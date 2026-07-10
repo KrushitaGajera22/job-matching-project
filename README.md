@@ -72,9 +72,7 @@ export default defineConfig([
 ]);
 ```
 
-# job-matching-project
-
-# AI Job Portal - Frontend
+# Job Matching Platform (Frontend)
 
 A modern AI-powered recruitment platform frontend built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, and **React Query**.
 
